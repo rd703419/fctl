@@ -40,6 +40,26 @@
     "scraped": "2026-12-07"
   },
   {
+    "id": "sc-df88861960",
+    "address": "3412 KING ROAD, SYLVANIA",
+    "zip": "43617",
+    "county": "Lucas",
+    "market": "lucas",
+    "stage": "Auction",
+    "filed": "2026-12-07",
+    "auction": "2026-01-19",
+    "est_value": 64000,
+    "source": "Amlin Auctions",
+    "url": "https://www.amlinauctions.com/auctions/detail/bw175232",
+    "notes": "MINIMUM BID AUCTION $64,000! 3412 King Road",
+    "tax_owed": null,
+    "redemption_period": "",
+    "tax_rate": null,
+    "zestimate": 199777,
+    "zestimate_60pct": 119866,
+    "scraped": "2026-12-07"
+  },
+  {
     "id": "sc-cef4d1dabc",
     "address": "Multiple properties \u2014 Falls Chu",
     "zip": "",
@@ -1535,8 +1555,8 @@
     "tax_owed": null,
     "redemption_period": "",
     "tax_rate": null,
-    "zestimate": null,
-    "zestimate_60pct": null,
+    "zestimate": 318900,
+    "zestimate_60pct": 191340,
     "scraped": "2026-11-14"
   },
   {
