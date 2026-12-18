@@ -40,6 +40,26 @@
     "scraped": "2026-12-18"
   },
   {
+    "id": "sc-2014d5aa0c",
+    "address": "415 OAKLAWN AVE, TOLEDO",
+    "zip": "43605",
+    "county": "Lucas",
+    "market": "lucas",
+    "stage": "Auction",
+    "filed": "2026-12-18",
+    "auction": "2026-01-11",
+    "est_value": 25000,
+    "source": "Amlin Auctions",
+    "url": "https://www.amlinauctions.com/auctions/detail/bw175904",
+    "notes": "MINIMUM BID AUCTION $25,000! 415 Oaklawn Ave",
+    "tax_owed": null,
+    "redemption_period": "",
+    "tax_rate": null,
+    "zestimate": 89633,
+    "zestimate_60pct": 53779,
+    "scraped": "2026-12-18"
+  },
+  {
     "id": "sc-74dd58e9c9",
     "address": "10810 SMUGGLERS NOTCH COURT, WHITE PLAINS, MD 20695",
     "zip": "20695",
