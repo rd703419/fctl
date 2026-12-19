@@ -5295,8 +5295,8 @@
     "tax_owed": null,
     "redemption_period": "",
     "tax_rate": null,
-    "zestimate": null,
-    "zestimate_60pct": null,
+    "zestimate": 796000,
+    "zestimate_60pct": 477600,
     "scraped": "2026-11-10"
   },
   {
