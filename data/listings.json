@@ -1,5 +1,45 @@
 [
   {
+    "id": "sc-92842c3822",
+    "address": "Multiple properties \u2014 Falls Chu",
+    "zip": "",
+    "county": "Falls Chu",
+    "market": "dmv",
+    "stage": "Tax Deed",
+    "filed": "2026-12-24",
+    "auction": null,
+    "est_value": null,
+    "source": "TACS (taxva.com)",
+    "url": "https://taxva.com/rs-tax-sales/city-of-falls-church-initial-advertisement-2/",
+    "notes": "VA tax deed sale \u2014 Falls Chu. See link for properties.",
+    "tax_owed": null,
+    "redemption_period": "",
+    "tax_rate": null,
+    "zestimate": null,
+    "zestimate_60pct": null,
+    "scraped": "2026-12-24"
+  },
+  {
+    "id": "sc-84dfcae3cf",
+    "address": "Multiple properties \u2014 Alexand",
+    "zip": "",
+    "county": "Alexand",
+    "market": "dmv",
+    "stage": "Tax Deed",
+    "filed": "2026-12-24",
+    "auction": null,
+    "est_value": null,
+    "source": "TACS (taxva.com)",
+    "url": "https://taxva.com/rs-tax-sales/city-of-alexandria-initial-advertisement-2/",
+    "notes": "VA tax deed sale \u2014 Alexand. See link for properties.",
+    "tax_owed": null,
+    "redemption_period": "",
+    "tax_rate": null,
+    "zestimate": null,
+    "zestimate_60pct": null,
+    "scraped": "2026-12-24"
+  },
+  {
     "id": "sc-f28326464d",
     "address": "Multiple properties \u2014 Falls Chu",
     "zip": "",
@@ -97,7 +137,7 @@
     "tax_rate": null,
     "zestimate": 292000,
     "zestimate_60pct": 175200,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-9e1c98e3f5",
@@ -117,7 +157,7 @@
     "tax_rate": null,
     "zestimate": 530000,
     "zestimate_60pct": 318000,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-ee89980b1d",
@@ -177,7 +217,7 @@
     "tax_rate": null,
     "zestimate": 906000,
     "zestimate_60pct": 543600,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-9af5b69269",
@@ -197,7 +237,7 @@
     "tax_rate": null,
     "zestimate": 303922,
     "zestimate_60pct": 182353,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-2b21d96f67",
@@ -337,7 +377,7 @@
     "tax_rate": null,
     "zestimate": 89633,
     "zestimate_60pct": 53779,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-74dd58e9c9",
@@ -357,7 +397,7 @@
     "tax_rate": null,
     "zestimate": 372887,
     "zestimate_60pct": 223732,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-afdb2b0bda",
@@ -377,7 +417,7 @@
     "tax_rate": null,
     "zestimate": 866000,
     "zestimate_60pct": 519600,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-ac2ba95f6f",
@@ -397,7 +437,7 @@
     "tax_rate": null,
     "zestimate": 59100,
     "zestimate_60pct": 35460,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-68d832e650",
@@ -457,7 +497,7 @@
     "tax_rate": null,
     "zestimate": 376000,
     "zestimate_60pct": 225600,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-b6be7bca2b",
@@ -477,7 +517,7 @@
     "tax_rate": null,
     "zestimate": 539700,
     "zestimate_60pct": 323820,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-b4f0632bd7",
@@ -557,7 +597,7 @@
     "tax_rate": null,
     "zestimate": 693000,
     "zestimate_60pct": 415800,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-4a3140982a",
@@ -597,7 +637,7 @@
     "tax_rate": null,
     "zestimate": 692000,
     "zestimate_60pct": 415200,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-5f226875f2",
@@ -617,7 +657,7 @@
     "tax_rate": null,
     "zestimate": 198000,
     "zestimate_60pct": 118800,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-041290a252",
@@ -717,7 +757,7 @@
     "tax_rate": null,
     "zestimate": 61000,
     "zestimate_60pct": 36600,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-4c69931ad9",
@@ -937,7 +977,7 @@
     "tax_rate": null,
     "zestimate": 316000,
     "zestimate_60pct": 189600,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-7a1a062a86",
@@ -1077,7 +1117,7 @@
     "tax_rate": null,
     "zestimate": 199777,
     "zestimate_60pct": 119866,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-cef4d1dabc",
@@ -1137,7 +1177,7 @@
     "tax_rate": null,
     "zestimate": 412088,
     "zestimate_60pct": 247252,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-e907336ab9",
@@ -1197,7 +1237,7 @@
     "tax_rate": null,
     "zestimate": 219455,
     "zestimate_60pct": 131673,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-d0704a9b86",
@@ -1217,7 +1257,7 @@
     "tax_rate": null,
     "zestimate": 731900,
     "zestimate_60pct": 439140,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-e15e0795de",
@@ -1277,7 +1317,7 @@
     "tax_rate": null,
     "zestimate": 196886,
     "zestimate_60pct": 118131,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-163137694d",
@@ -1337,7 +1377,7 @@
     "tax_rate": null,
     "zestimate": 673389,
     "zestimate_60pct": 404033,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-9d3b6396e4",
@@ -1357,7 +1397,7 @@
     "tax_rate": null,
     "zestimate": 735300,
     "zestimate_60pct": 441180,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-e328a93c29",
@@ -1417,7 +1457,7 @@
     "tax_rate": null,
     "zestimate": 805272,
     "zestimate_60pct": 483163,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-2320490428",
@@ -1497,7 +1537,7 @@
     "tax_rate": null,
     "zestimate": 506542,
     "zestimate_60pct": 303925,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-f971ae8405",
@@ -1637,7 +1677,7 @@
     "tax_rate": null,
     "zestimate": 729475,
     "zestimate_60pct": 437685,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-eb33069059",
@@ -1697,7 +1737,7 @@
     "tax_rate": null,
     "zestimate": 295035,
     "zestimate_60pct": 177021,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-7cf880c043",
@@ -1717,7 +1757,7 @@
     "tax_rate": null,
     "zestimate": 244900,
     "zestimate_60pct": 146940,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-54bccb219f",
@@ -1737,7 +1777,7 @@
     "tax_rate": null,
     "zestimate": 295035,
     "zestimate_60pct": 177021,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-92603b785d",
@@ -1797,7 +1837,7 @@
     "tax_rate": null,
     "zestimate": 594000,
     "zestimate_60pct": 356400,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-b08fdc9fd8",
@@ -1877,7 +1917,7 @@
     "tax_rate": null,
     "zestimate": 231200,
     "zestimate_60pct": 138720,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-3ee057d77d",
@@ -2057,7 +2097,7 @@
     "tax_rate": null,
     "zestimate": 692000,
     "zestimate_60pct": 415200,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-fb5e409f0a",
@@ -2137,7 +2177,7 @@
     "tax_rate": null,
     "zestimate": 124577,
     "zestimate_60pct": 74746,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-f35fdd660a",
@@ -2157,7 +2197,7 @@
     "tax_rate": null,
     "zestimate": 866000,
     "zestimate_60pct": 519600,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-ba5a8f8fa2",
@@ -2177,7 +2217,7 @@
     "tax_rate": null,
     "zestimate": 59000,
     "zestimate_60pct": 35400,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-8695f0dc31",
@@ -2197,7 +2237,7 @@
     "tax_rate": null,
     "zestimate": 105373,
     "zestimate_60pct": 63223,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-4ca07c24c7",
@@ -2217,7 +2257,7 @@
     "tax_rate": null,
     "zestimate": 373034,
     "zestimate_60pct": 223820,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-d1b9f64315",
@@ -2337,7 +2377,7 @@
     "tax_rate": null,
     "zestimate": 669100,
     "zestimate_60pct": 401460,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-2d06cb94f8",
@@ -2357,7 +2397,7 @@
     "tax_rate": null,
     "zestimate": 291000,
     "zestimate_60pct": 174600,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-bded722b6b",
@@ -2377,7 +2417,7 @@
     "tax_rate": null,
     "zestimate": 105373,
     "zestimate_60pct": 63223,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-bb160bb419",
@@ -2637,7 +2677,7 @@
     "tax_rate": null,
     "zestimate": 341100,
     "zestimate_60pct": 204660,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-3d1940b454",
@@ -2697,7 +2737,7 @@
     "tax_rate": null,
     "zestimate": 421000,
     "zestimate_60pct": 252600,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-8ee6fe1052",
@@ -2717,7 +2757,7 @@
     "tax_rate": null,
     "zestimate": 382000,
     "zestimate_60pct": 229200,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-81193a1665",
@@ -2737,7 +2777,7 @@
     "tax_rate": null,
     "zestimate": 718000,
     "zestimate_60pct": 430800,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-0db9f86bf7",
@@ -2757,7 +2797,7 @@
     "tax_rate": null,
     "zestimate": 1489700,
     "zestimate_60pct": 893820,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-87d4320706",
@@ -2877,7 +2917,7 @@
     "tax_rate": null,
     "zestimate": 903323,
     "zestimate_60pct": 541993,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-5c20e3189f",
@@ -2897,7 +2937,7 @@
     "tax_rate": null,
     "zestimate": 608600,
     "zestimate_60pct": 365160,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-d1a40f6948",
@@ -3237,7 +3277,7 @@
     "tax_rate": null,
     "zestimate": 502500,
     "zestimate_60pct": 301500,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-c2d1dac6cc",
@@ -3357,7 +3397,7 @@
     "tax_rate": null,
     "zestimate": 478300,
     "zestimate_60pct": 286980,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-c87d3c4a51",
@@ -3597,7 +3637,7 @@
     "tax_rate": null,
     "zestimate": 510400,
     "zestimate_60pct": 306240,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-84f1cde974",
@@ -3617,7 +3657,7 @@
     "tax_rate": null,
     "zestimate": 195200,
     "zestimate_60pct": 117120,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-259c7dbe42",
@@ -3657,7 +3697,7 @@
     "tax_rate": null,
     "zestimate": 445000,
     "zestimate_60pct": 267000,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-7b3439a460",
@@ -3937,7 +3977,7 @@
     "tax_rate": null,
     "zestimate": 723000,
     "zestimate_60pct": 433800,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-20073916d8",
@@ -4017,7 +4057,7 @@
     "tax_rate": null,
     "zestimate": 718000,
     "zestimate_60pct": 430800,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-6f40824564",
@@ -4037,7 +4077,7 @@
     "tax_rate": null,
     "zestimate": 647600,
     "zestimate_60pct": 388560,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-5c4777fe0b",
@@ -4157,7 +4197,7 @@
     "tax_rate": null,
     "zestimate": 75044,
     "zestimate_60pct": 45026,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-f258353147",
@@ -4177,7 +4217,7 @@
     "tax_rate": null,
     "zestimate": 75044,
     "zestimate_60pct": 45026,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-7c2e28c9e5",
@@ -4197,7 +4237,7 @@
     "tax_rate": null,
     "zestimate": 75044,
     "zestimate_60pct": 45026,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-0fbd87b9d8",
@@ -4217,7 +4257,7 @@
     "tax_rate": null,
     "zestimate": 304600,
     "zestimate_60pct": 182760,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-5194683959",
@@ -4237,7 +4277,7 @@
     "tax_rate": null,
     "zestimate": 74000,
     "zestimate_60pct": 44400,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-39b17530a4",
@@ -4257,7 +4297,7 @@
     "tax_rate": null,
     "zestimate": null,
     "zestimate_60pct": null,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-8447832bbf",
@@ -4277,7 +4317,7 @@
     "tax_rate": null,
     "zestimate": 768300,
     "zestimate_60pct": 460980,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-3f7d1704e6",
@@ -4297,7 +4337,7 @@
     "tax_rate": null,
     "zestimate": 3756220,
     "zestimate_60pct": 2253732,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-69aa3790ff",
@@ -4377,7 +4417,7 @@
     "tax_rate": null,
     "zestimate": 381900,
     "zestimate_60pct": 229140,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-e3ae7d38c5",
@@ -4397,7 +4437,7 @@
     "tax_rate": null,
     "zestimate": 718000,
     "zestimate_60pct": 430800,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-039a9a640b",
@@ -4477,7 +4517,7 @@
     "tax_rate": null,
     "zestimate": 903000,
     "zestimate_60pct": 541800,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-11e0f964e9",
@@ -4637,7 +4677,7 @@
     "tax_rate": null,
     "zestimate": 1109000,
     "zestimate_60pct": 665400,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-196a2fee4d",
@@ -4957,7 +4997,7 @@
     "tax_rate": null,
     "zestimate": 64000,
     "zestimate_60pct": 38400,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-005e64a766",
@@ -5277,7 +5317,7 @@
     "tax_rate": null,
     "zestimate": 371000,
     "zestimate_60pct": 222600,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-b3bd3862e2",
@@ -5377,7 +5417,7 @@
     "tax_rate": null,
     "zestimate": 2427568,
     "zestimate_60pct": 1456540,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-7431911218",
@@ -6017,7 +6057,7 @@
     "tax_rate": null,
     "zestimate": 4912500,
     "zestimate_60pct": 2947500,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-1fc309f148",
@@ -6757,7 +6797,7 @@
     "tax_rate": null,
     "zestimate": 204000,
     "zestimate_60pct": 122400,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-fca5fbcdba",
@@ -6797,7 +6837,7 @@
     "tax_rate": null,
     "zestimate": 498473,
     "zestimate_60pct": 299083,
-    "scraped": "2026-12-23"
+    "scraped": "2026-12-24"
   },
   {
     "id": "sc-0c2a4d133b",
@@ -6978,105 +7018,5 @@
     "zestimate": 278500,
     "zestimate_60pct": 167100,
     "scraped": "2026-11-23"
-  },
-  {
-    "id": "sc-21bdcf7bef",
-    "address": "Multiple properties \u2014 Falls Chu",
-    "zip": "",
-    "county": "Falls Chu",
-    "market": "dmv",
-    "stage": "Tax Deed",
-    "filed": "2026-09-24",
-    "auction": null,
-    "est_value": null,
-    "source": "TACS (taxva.com)",
-    "url": "https://taxva.com/rs-tax-sales/city-of-falls-church-initial-advertisement-2/",
-    "notes": "VA tax deed sale \u2014 Falls Chu. See link for properties.",
-    "tax_owed": null,
-    "redemption_period": "",
-    "tax_rate": null,
-    "zestimate": null,
-    "zestimate_60pct": null,
-    "scraped": "2026-09-24"
-  },
-  {
-    "id": "sc-8697bf83b3",
-    "address": "Multiple properties \u2014 Alexand",
-    "zip": "",
-    "county": "Alexand",
-    "market": "dmv",
-    "stage": "Tax Deed",
-    "filed": "2026-09-24",
-    "auction": null,
-    "est_value": null,
-    "source": "TACS (taxva.com)",
-    "url": "https://taxva.com/rs-tax-sales/city-of-alexandria-initial-advertisement-2/",
-    "notes": "VA tax deed sale \u2014 Alexand. See link for properties.",
-    "tax_owed": null,
-    "redemption_period": "",
-    "tax_rate": null,
-    "zestimate": null,
-    "zestimate_60pct": null,
-    "scraped": "2026-09-24"
-  },
-  {
-    "id": "sc-e76825cd06",
-    "address": "1602 EAST CHASE STREET, BALTIMORE, MD 21213",
-    "zip": "21213",
-    "county": "Baltimore City",
-    "market": "dmv",
-    "stage": "Auction",
-    "filed": "2026-09-24",
-    "auction": "2026-10-29",
-    "est_value": 100000,
-    "source": "Rosenberg & Assoc.",
-    "url": "https://rosenberg-assoc.com/foreclosure-sales/",
-    "notes": "Case: 25-005106-MD-F-1. Deposit: $ 10,000",
-    "tax_owed": null,
-    "redemption_period": "",
-    "tax_rate": null,
-    "zestimate": 142116,
-    "zestimate_60pct": 85269,
-    "scraped": "2026-11-09"
-  },
-  {
-    "id": "sc-96afd27416",
-    "address": "2811 CITRUS LANE, SPRINGDALE, MD 20774",
-    "zip": "20774",
-    "county": "Prince George's MD",
-    "market": "dmv",
-    "stage": "Auction",
-    "filed": "2026-09-24",
-    "auction": "2026-10-27",
-    "est_value": 500000,
-    "source": "Rosenberg & Assoc.",
-    "url": "https://rosenberg-assoc.com/foreclosure-sales/",
-    "notes": "Case: 22-001199-MD-F-1. Deposit: $ 30,000",
-    "tax_owed": null,
-    "redemption_period": "",
-    "tax_rate": null,
-    "zestimate": 392700,
-    "zestimate_60pct": 235620,
-    "scraped": "2026-11-07"
-  },
-  {
-    "id": "sc-fcad5df7c5",
-    "address": "16971 PURCELLVILLE ROAD, PURCELLVILLE, VA 20132",
-    "zip": "20132",
-    "county": "Loudoun",
-    "market": "dmv",
-    "stage": "Auction",
-    "filed": "2026-09-24",
-    "auction": "2026-11-30",
-    "est_value": 200000,
-    "source": "Rosenberg & Assoc.",
-    "url": "https://rosenberg-assoc.com/foreclosure-sales/",
-    "notes": "Case: 26-005879-VA-F-1. Deposit: $ 20,000",
-    "tax_owed": null,
-    "redemption_period": "",
-    "tax_rate": null,
-    "zestimate": 780782,
-    "zestimate_60pct": 468469,
-    "scraped": "2026-12-11"
   }
 ]
