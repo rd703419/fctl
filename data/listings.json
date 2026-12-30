@@ -40,6 +40,26 @@
     "scraped": "2026-12-30"
   },
   {
+    "id": "sc-2e47c51dfd",
+    "address": "105 PORT COURT, GRASONVILLE, MD 21638",
+    "zip": "21638",
+    "county": "Queen Anne`s",
+    "market": "dmv",
+    "stage": "Auction",
+    "filed": "2026-12-30",
+    "auction": "2027-02-02",
+    "est_value": 300000,
+    "source": "Rosenberg & Assoc.",
+    "url": "https://rosenberg-assoc.com/foreclosure-sales/",
+    "notes": "Case: 22-000436-MD-F-1. Deposit: $ 30,000",
+    "tax_owed": null,
+    "redemption_period": "",
+    "tax_rate": null,
+    "zestimate": 451100,
+    "zestimate_60pct": 270660,
+    "scraped": "2026-12-30"
+  },
+  {
     "id": "sc-cb10dc09d0",
     "address": "2113 PIMMIT DRIVE, FALLS CHURCH, VA 22043",
     "zip": "22043",
@@ -135,8 +155,8 @@
     "tax_owed": null,
     "redemption_period": "",
     "tax_rate": null,
-    "zestimate": null,
-    "zestimate_60pct": null,
+    "zestimate": 466300,
+    "zestimate_60pct": 279780,
     "scraped": "2026-12-30"
   },
   {
