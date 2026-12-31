@@ -2647,7 +2647,7 @@
     "market": "dmv",
     "stage": "Auction",
     "filed": "2026-11-18",
-    "auction": "2026-12-17",
+    "auction": "2027-02-04",
     "est_value": 100000,
     "source": "Rosenberg & Assoc.",
     "url": "https://rosenberg-assoc.com/foreclosure-sales/",
@@ -2657,7 +2657,7 @@
     "tax_rate": null,
     "zestimate": 59000,
     "zestimate_60pct": 35400,
-    "scraped": "2026-12-28"
+    "scraped": "2026-12-31"
   },
   {
     "id": "sc-8695f0dc31",
